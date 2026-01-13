@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>AirBiome</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f6f8fb;
+  color: #222;
+}
+header {
+  text-align: center;
+  padding: 80px 20px 60px;
+  background: white;
+}
+.logo-box {
+  display: inline-block;
+  padding: 25px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+}
+.logo-box img {
+  height: 80px;
+}
+h1 {
+  font-size: 38px;
+  margin: 10px 0;
+}
+h2 {
+  font-size: 18px;
+  font-weight: normal;
+  color: #555;
+}
+.lang-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+.lang-toggle button {
+  border: none;
+  background: #eee;
+  padding: 6px 12px;
+  margin-left: 4px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  color: #777;
+}
+.hidden { display: none; }
+</style>
+</head>
+
+<body>
+
+<div class="lang-toggle">
+  <button onclick="setLang('ko')">KR</button>
+  <button onclick="setLang('en')">EN</button>
+</div>
+
+<header>
+  <div class="logo-box">
+    <img src="logo.png" alt="AirBiome Logo">
+  </div>
+  <h1>AirBiome</h1>
+
+  <h2 class="lang-en">Where Clean Air Meets Health Data</h2>
+  <h2 class="lang-ko hidden">공기에서 시작하는 건강 데이터</h2>
+</header>
+
+<section>
+  <h3 class="lang-en">Dr.Fresh</h3>
+  <h3 class="lang-ko hidden">닥터후레쉬</h3>
+
+  <p class="lang-en">
+    Dr.Fresh is a patented built-in toilet odor elimination system that removes odors
+    before they spread into the air using a water-based, eco-friendly mechanism.
+  </p>
+
+  <p class="lang-ko hidden">
+    닥터후레쉬는 특허 기술을 기반으로 변기 내부에서 발생하는 악취를
+    공기 중 확산 전에 제거하는 친환경 악취 제거 장치입니다.
+  </p>
+</section>
+
+<section>
+  <h3 class="lang-en">AirBiome Health (In Development)</h3>
+  <h3 class="lang-ko hidden">AirBiome Health (개발 중)</h3>
+
+  <p class="lang-en">
+    AirBiome Health enhances the system with sensors to analyze odor and gas patterns,
+    providing insights into gut health and microbiome balance.
+  </p>
+
+  <p class="lang-ko hidden">
+    AirBiome Health는 센서를 통해 냄새와 가스 패턴을 분석하여
+    장 건강 및 마이크로바이옴 상태를 관리하는 헬스케어 시스템입니다.
+  </p>
+</section>
+
+<footer>
+  © AirBiome. All rights reserved.
+</footer>
+
+<script>
+function setLang(lang) {
+  document.querySelectorAll('.lang-en').forEach(el =>
+    el.classList.toggle('hidden', lang !== 'en')
+  );
+  document.querySelectorAll('.lang-ko').forEach(el =>
+    el.classList.toggle('hidden', lang !== 'ko')
+  );
+}
+</script>
+
+</body>
+</html>
